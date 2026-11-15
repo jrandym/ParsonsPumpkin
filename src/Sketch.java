@@ -5,8 +5,8 @@ public class Sketch extends PApplet {
     // Processing sketch code goes here
 
     public void settings() {
-        fullScreen(1);
-        // size(800, 400);
+        // fullScreen(2);
+        size(800, 400);
     }
 
     public void setup() {
